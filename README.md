@@ -12,17 +12,6 @@
   <img src="https://img.shields.io/badge/Lizenz-MIT-D8AF5C?style=flat-square" alt="MIT-Lizenz">
 </p>
 
-```text
-  ____   ____ _  ___   _       _          _
- |  _ \ / ___| |/ / \ | |     | |    __ _| |__  ___
- | | | | |  _| ' /|  \| |  _  | |   / _` | '_ \/ __|
- | |_| | |_| | . \| |\  | (_|) | |__| (_| | |_) \__ \
- |____/ \____|_|\_\_| \_|  @  |_____\__,_|_.__/|___/
-
-                 I N S P E C T O R
-     WHO MADE IT · IS IT SIGNED · WHERE DOES IT TALK
-```
-
 # Jedes Programm auf deinem PC. Mit Absender. Und Ziel.
 
 **DGKN@Labs inspector** beantwortet zwei Fragen in einem Fenster:
