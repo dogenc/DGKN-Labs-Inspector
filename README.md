@@ -3,13 +3,17 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows 10 und 11">
-  <img src="https://img.shields.io/badge/.NET-10-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10">
-  <img src="https://img.shields.io/badge/UI-WPF-0A84FF?style=flat-square" alt="WPF">
-  <img src="https://img.shields.io/badge/Version-2.0.0-1D1D1F?style=flat-square" alt="Version 2.0.0">
-  <img src="https://img.shields.io/badge/Admin-optional-1B9E4B?style=flat-square" alt="Adminrechte optional">
-  <img src="https://img.shields.io/badge/Telemetrie-keine-1B9E4B?style=flat-square" alt="Keine Telemetrie">
-  <img src="https://img.shields.io/badge/Lizenz-MIT-D8AF5C?style=flat-square" alt="MIT-Lizenz">
+  <img src="docs/readme/version.svg" alt="VERSION 2.0.0">
+  <a href="MainWindow.xaml.cs"><img src="docs/readme/language.svg" alt="C#"></a>
+  <img src="docs/readme/windows.svg" alt="WINDOWS 10 / 11">
+  <a href="MainWindow.xaml.cs"><img src="docs/readme/dotnet.svg" alt=".NET 10"></a>
+  <img src="docs/readme/ui.svg" alt="UI WPF">
+  <a href="LICENSE"><img src="docs/readme/license.svg" alt="MIT"></a>
+</p>
+
+<p align="center">
+  <img src="docs/readme/admin.svg" alt="ADMIN optional">
+  <img src="docs/readme/telemetry.svg" alt="TELEMETRIE keine">
 </p>
 
 # Jedes Programm auf deinem PC. Mit Absender. Und Ziel.

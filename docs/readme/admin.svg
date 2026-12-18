@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="143" height="22" viewBox="0 0 143 22" role="img" aria-label="ADMIN optional">
+<title>ADMIN optional</title>
+<rect width="143" height="22" rx="4" fill="#132336"/><path fill="#77dcff" d="M70 0H139q4 0 4 4v14q0 4-4 4H70Z"/>
+<g transform="translate(7 4) scale(.7)" fill="none" stroke="#77dcff" color="#77dcff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 1 18 4v5q0 6-8 10-8-4-8-10V4ZM6 10l3 3 5-6"/></g>
+<g font-family="DejaVu Sans Mono,monospace" font-size="11" font-weight="bold" text-anchor="middle"><text x="46" y="15" fill="#f3f8ff">ADMIN</text><text x="106.5" y="15" fill="#091624">optional</text></g></svg>

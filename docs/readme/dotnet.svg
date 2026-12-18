@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="28" viewBox="0 0 94 28" role="img" aria-label=".NET 10">
+<title>.NET 10</title>
+<rect width="94" height="28" rx="4" fill="#132336"/><path fill="#bba8ff" d="M63 0H90q4 0 4 4v20q0 4-4 4H63Z"/>
+<g transform="translate(7 7) scale(.7)" fill="none" stroke="#bba8ff" color="#bba8ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 5 10 1 19 5V15L10 19 1 15ZM1 5l9 5 9-5M10 10v9"/></g>
+<g font-family="DejaVu Sans Mono,monospace" font-size="11" font-weight="bold" text-anchor="middle"><text x="42.5" y="18" fill="#f3f8ff">.NET</text><text x="78.5" y="18" fill="#091624">10</text></g></svg>
